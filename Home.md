@@ -1,4 +1,4 @@
-## Welcome to the Charon's Lantern Keepers wiki!
+## Welcome to the Charlie's Lantern Keepers wiki!
 
 ![lantern](https://liveforfilms.files.wordpress.com/2010/03/charon.jpg)
 [Source](https://liveforfilms.files.wordpress.com/2010/03/charon.jpg)
